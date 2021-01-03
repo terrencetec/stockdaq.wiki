@@ -1,0 +1,3 @@
+Welcome to the stockdaq wiki!
+
+All stocks 'here <https://old.nasdaq.com/screening/companies-by-name.aspx?letter=0&render=download&exchange=>'_
